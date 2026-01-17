@@ -1,0 +1,25 @@
+2025/09/24-15:29:03.427 c98 Reusing MANIFEST C:\Users\asp\AppData\Local\Temp\flutter_tools.ee318add\flutter_tools_chrome_device.d234081f\Default\IndexedDB\http_localhost_50955.indexeddb.leveldb/MANIFEST-000001
+2025/09/24-15:29:03.429 c98 Recovering log #7
+2025/09/24-15:29:03.431 c98 Reusing old log C:\Users\asp\AppData\Local\Temp\flutter_tools.ee318add\flutter_tools_chrome_device.d234081f\Default\IndexedDB\http_localhost_50955.indexeddb.leveldb/000007.log 
+2025/09/24-15:29:03.733 1adc Level-0 table #12: started
+2025/09/24-15:29:03.777 1adc Level-0 table #12: 6847 bytes OK
+2025/09/24-15:29:03.838 1adc Delete type=0 #7
+2025/09/24-15:29:03.838 24c4 Manual compaction at level-0 from '\x00\x05\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x06\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/09/24-15:31:03.809 c98 Compacting 1@1 + 1@2 files
+2025/09/24-15:31:03.842 c98 Generated table #13@1: 39 keys, 1182 bytes
+2025/09/24-15:31:03.843 c98 Compacted 1@1 + 1@2 files => 1182 bytes
+2025/09/24-15:31:03.855 c98 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/09/24-15:31:03.856 c98 Delete type=2 #9
+2025/09/24-15:31:03.857 c98 Delete type=2 #12
+2025/09/24-16:23:14.628 c98 Level-0 table #15: started
+2025/09/24-16:23:14.644 c98 Level-0 table #15: 7570 bytes OK
+2025/09/24-16:23:14.656 c98 Delete type=0 #11
+2025/09/24-16:23:14.657 c98 Manual compaction at level-0 from (begin) .. (end); will stop at (end)
+2025/09/24-16:23:14.657 c98 Manual compaction at level-1 from (begin) .. (end); will stop at '\x00\x02\x01\x02\x01C\x00f\x00i\x00r\x00e\x00b\x00a\x00s\x00e\x00:\x00a\x00u\x00t\x00h\x00U\x00s\x00e\x00r\x00:\x00A\x00I\x00z\x00a\x00S\x00y\x00C\x00p\x00e\x00j\x009\x00s\x00i\x00u\x00O\x006\x00o\x00b\x00B\x00O\x009\x00j\x00z\x00P\x00Y\x00_\x00k\x001\x008\x003\x00V\x00-\x00E\x00o\x004\x00l\x00R\x00V\x00k\x00:\x00[\x00D\x00E\x00F\x00A\x00U\x00L\x00T\x00]' @ 238 : 1
+2025/09/24-16:23:14.657 c98 Compacting 1@1 + 1@2 files
+2025/09/24-16:23:14.666 c98 Generated table #16@1: 36 keys, 2823 bytes
+2025/09/24-16:23:14.666 c98 Compacted 1@1 + 1@2 files => 2823 bytes
+2025/09/24-16:23:14.673 c98 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/09/24-16:23:14.673 c98 Delete type=2 #13
+2025/09/24-16:23:14.674 c98 Delete type=2 #15
+2025/09/24-16:23:14.675 c98 Manual compaction at level-1 from '\x00\x02\x01\x02\x01C\x00f\x00i\x00r\x00e\x00b\x00a\x00s\x00e\x00:\x00a\x00u\x00t\x00h\x00U\x00s\x00e\x00r\x00:\x00A\x00I\x00z\x00a\x00S\x00y\x00C\x00p\x00e\x00j\x009\x00s\x00i\x00u\x00O\x006\x00o\x00b\x00B\x00O\x009\x00j\x00z\x00P\x00Y\x00_\x00k\x001\x008\x003\x00V\x00-\x00E\x00o\x004\x00l\x00R\x00V\x00k\x00:\x00[\x00D\x00E\x00F\x00A\x00U\x00L\x00T\x00]' @ 238 : 1 .. (end); will stop at (end)
